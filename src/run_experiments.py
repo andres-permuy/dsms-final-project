@@ -1,4 +1,4 @@
-"""Project entrypoint for data audit and training-only exploratory analysis."""
+"""Project entrypoint for data audit, exploratory analysis and validation-only model selection."""
 
 import argparse
 import csv
@@ -85,16 +85,20 @@ def run_audit(config):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--stage", choices=["audit", "eda"], required=True)
+    parser.add_argument("--stage", choices=["audit", "eda", "train"], required=True)
     parser.add_argument("--config", default=DEFAULT_CONFIG, help="Project YAML path")
     parser.add_argument("--eda-config", default="config/eda.yaml", help="EDA YAML path")
+    parser.add_argument("--models-config", default="config/models.yaml", help="Model-grid YAML path")
     args = parser.parse_args()
     try:
         config = load_config(args.config)
         if args.stage == "audit":
             run_audit(config)
-        else:
+        elif args.stage == "eda":
             from src.eda import run_eda
             run_eda(config, args.eda_config)
+        else:
+            from src.models import run_training
+            run_training(config, args.models_config)
     except (OSError, ValueError, KeyError, TypeError, csv.Error) as error:
         parser.exit(1, f"{args.stage.upper()} failed: {error}\nDo not use prior stage outputs until corrected.\n")

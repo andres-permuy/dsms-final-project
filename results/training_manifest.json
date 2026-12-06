@@ -1,0 +1,100 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-06T21:53:29.606898+00:00",
+  "git_commit": "5c15a47319dd2e017cfc6a8f34c4a74fd383e1d4",
+  "python_version": "3.12.3",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "PyYAML": "6.0.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "seed": 42,
+  "models_config": {
+    "dummy": {
+      "strategy": "most_frequent"
+    },
+    "logreg": {
+      "solver": "lbfgs",
+      "max_iter": 2000,
+      "C": [
+        0.1,
+        1.0,
+        10.0
+      ]
+    },
+    "tree": {
+      "criterion": "gini",
+      "max_depth": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "min_samples_leaf": [
+        1,
+        5,
+        10
+      ]
+    },
+    "rf": {
+      "criterion": "gini",
+      "n_estimators": 150,
+      "max_features": "sqrt",
+      "bootstrap": true,
+      "n_jobs": 2,
+      "max_depth": [
+        6,
+        12,
+        null
+      ],
+      "min_samples_leaf": [
+        1,
+        5
+      ]
+    }
+  },
+  "models_config_sha256": "6a5278cce4ba44ea0483a571194b896f16ce5e9eebae8c462da9ab05015c2659",
+  "source_sha256": {
+    "raw24": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+    "dir4": "3e2f8ec98af5cc66d31b120222f92c0fbfd5033bbc78e50f8edf74f2e236c9ee",
+    "dir2": "901f0027c108917e47ee4e67beda95d6e81b598646c05383816db6905915983d"
+  },
+  "split_sha256": "efc6087ce35f612545882fa1164279c540b77199da055e644804ca55bba5fab8",
+  "code_sha256": {
+    "models.py": "d34fe9012033a70aee0e1beb5a6b92ca62eb1476a81ba7c3f79214f1b84eea03",
+    "data.py": "158323cb5b5f417befb0b749cc460788973c7e857cc48ece46fcbd472eb62880",
+    "evaluation.py": "d775fc7e135ed64bd4038ec6ed37c13299b363e1c48d52da50d502bc775b4c2a",
+    "run_experiments.py": "4ea8d4eafbbb7644e7fc9bd57a0568f5343651b3a356c347b6fb6dba27f868a7"
+  },
+  "fit_partition": "train",
+  "selection_partition": "validation",
+  "test_scored": false,
+  "n_train": 3228,
+  "n_validation": 1046,
+  "candidate_count": 66,
+  "selected_count": 12,
+  "runtime_seconds": 7.687423482999293,
+  "artifacts": {
+    "models/raw24_dummy.pkl": "68810b20840e400b404af3ed966d5ca86bd1af13b0598665fc702b9ff0dcf002",
+    "models/raw24_logreg.pkl": "bbd87e113e2dbe3201571a87e017bd929b8f6d63c934199662418efa0ac5db75",
+    "models/raw24_tree.pkl": "3c300844312726e10273c02774568fcdde8191896d7c54e0b18d78343861b296",
+    "tree_rules_raw24.txt": "7405c73aff18aa24829079455007709fa5606f8c4e187a541149755fc7b848c3",
+    "models/raw24_rf.pkl": "43d0821886c9b88c5a32d00e4f343a39abe1f08887b3ee6f023894c9599353e8",
+    "models/dir4_dummy.pkl": "ee287ccc8964d8d872c898e5301659e9d09d03aa17d9f935f7fdcce5ba4afc70",
+    "models/dir4_logreg.pkl": "6b75f4ec88ed16ed829bedbe0b0a6d0e6b99ea5022d30b223232637233151ae9",
+    "models/dir4_tree.pkl": "c094c3f621f2c0121c6c2b184cb8b33dee7841891305562b88dd4b4efe38b851",
+    "tree_rules_dir4.txt": "cc48235645466b6cadf01b69c88e94dd4e4e2620b57e178cc629cd6ce1045ffe",
+    "models/dir4_rf.pkl": "9ea6fa230be7090cd0b6e662c95e7ceb3febee98a1d7edc903718c2f9026f668",
+    "models/dir2_dummy.pkl": "a2cfe8afe2ef33b433e8e04e671af5e6d5ca5ada4ddac426dd70db4e801d0ef4",
+    "models/dir2_logreg.pkl": "46d329ac7b5904bb44734b54d600e7f218e40591405500ef234a7fb11e5f1f31",
+    "models/dir2_tree.pkl": "1be9cbc8c9df97678a589147b12f0277c2e471bd97f3fb65695f8a694d330767",
+    "tree_rules_dir2.txt": "cc48235645466b6cadf01b69c88e94dd4e4e2620b57e178cc629cd6ce1045ffe",
+    "models/dir2_rf.pkl": "e9dbcabf4565625fb656893c798f97563e8457fab3b3a1376f34b06bfde8dbd5",
+    "validation_metrics.csv": "08677e960c73c151f2509cea409c4a9602db7cb0fa9e0a79542531d9885e6c5f",
+    "selected_params.json": "afbd552f1d15bb70eb6e4de51e3b68b030f6c5e9cd6b0b05ba9e9048b6c45252"
+  }
+}

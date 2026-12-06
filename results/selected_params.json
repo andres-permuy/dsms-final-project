@@ -1,0 +1,525 @@
+{
+  "selection_metric": "macro_f1",
+  "fit_partition": "train",
+  "selection_partition": "validation",
+  "refit": false,
+  "seed": 42,
+  "labels": [
+    "Move-Forward",
+    "Slight-Right-Turn",
+    "Sharp-Right-Turn",
+    "Slight-Left-Turn"
+  ],
+  "split_sha256": "efc6087ce35f612545882fa1164279c540b77199da055e644804ca55bba5fab8",
+  "source_sha256": {
+    "raw24": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+    "dir4": "3e2f8ec98af5cc66d31b120222f92c0fbfd5033bbc78e50f8edf74f2e236c9ee",
+    "dir2": "901f0027c108917e47ee4e67beda95d6e81b598646c05383816db6905915983d"
+  },
+  "models": {
+    "raw24": {
+      "dummy": {
+        "candidate_id": 0,
+        "features": [
+          "US1",
+          "US2",
+          "US3",
+          "US4",
+          "US5",
+          "US6",
+          "US7",
+          "US8",
+          "US9",
+          "US10",
+          "US11",
+          "US12",
+          "US13",
+          "US14",
+          "US15",
+          "US16",
+          "US17",
+          "US18",
+          "US19",
+          "US20",
+          "US21",
+          "US22",
+          "US23",
+          "US24"
+        ],
+        "params": {
+          "strategy": "most_frequent"
+        },
+        "estimator_params": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "validation_macro_f1": 0.15133333333333332,
+        "validation_accuracy": 0.4340344168260038,
+        "model_file": "models/raw24_dummy.pkl",
+        "model_sha256": "68810b20840e400b404af3ed966d5ca86bd1af13b0598665fc702b9ff0dcf002"
+      },
+      "logreg": {
+        "candidate_id": 1,
+        "features": [
+          "US1",
+          "US2",
+          "US3",
+          "US4",
+          "US5",
+          "US6",
+          "US7",
+          "US8",
+          "US9",
+          "US10",
+          "US11",
+          "US12",
+          "US13",
+          "US14",
+          "US15",
+          "US16",
+          "US17",
+          "US18",
+          "US19",
+          "US20",
+          "US21",
+          "US22",
+          "US23",
+          "US24"
+        ],
+        "params": {
+          "C": 1.0,
+          "max_iter": 2000,
+          "random_state": 42,
+          "solver": "lbfgs"
+        },
+        "estimator_params": {
+          "C": 1.0,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": 0.0,
+          "max_iter": 2000,
+          "n_jobs": null,
+          "penalty": "deprecated",
+          "random_state": 42,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "validation_macro_f1": 0.6329835908713629,
+        "validation_accuracy": 0.6921606118546845,
+        "model_file": "models/raw24_logreg.pkl",
+        "model_sha256": "bbd87e113e2dbe3201571a87e017bd929b8f6d63c934199662418efa0ac5db75",
+        "scaler_params": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "tree": {
+        "candidate_id": 9,
+        "features": [
+          "US1",
+          "US2",
+          "US3",
+          "US4",
+          "US5",
+          "US6",
+          "US7",
+          "US8",
+          "US9",
+          "US10",
+          "US11",
+          "US12",
+          "US13",
+          "US14",
+          "US15",
+          "US16",
+          "US17",
+          "US18",
+          "US19",
+          "US20",
+          "US21",
+          "US22",
+          "US23",
+          "US24"
+        ],
+        "params": {
+          "criterion": "gini",
+          "max_depth": 6,
+          "min_samples_leaf": 10,
+          "random_state": 42
+        },
+        "estimator_params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 6,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 10,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 42,
+          "splitter": "best"
+        },
+        "validation_macro_f1": 0.9682889555626866,
+        "validation_accuracy": 0.98565965583174,
+        "model_file": "models/raw24_tree.pkl",
+        "model_sha256": "3c300844312726e10273c02774568fcdde8191896d7c54e0b18d78343861b296",
+        "tree_depth": 6,
+        "tree_leaves": 16,
+        "rules_file": "tree_rules_raw24.txt"
+      },
+      "rf": {
+        "candidate_id": 5,
+        "features": [
+          "US1",
+          "US2",
+          "US3",
+          "US4",
+          "US5",
+          "US6",
+          "US7",
+          "US8",
+          "US9",
+          "US10",
+          "US11",
+          "US12",
+          "US13",
+          "US14",
+          "US15",
+          "US16",
+          "US17",
+          "US18",
+          "US19",
+          "US20",
+          "US21",
+          "US22",
+          "US23",
+          "US24"
+        ],
+        "params": {
+          "bootstrap": true,
+          "criterion": "gini",
+          "max_depth": null,
+          "max_features": "sqrt",
+          "min_samples_leaf": 1,
+          "n_estimators": 150,
+          "n_jobs": 2,
+          "random_state": 42
+        },
+        "estimator_params": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": null,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 1,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 150,
+          "n_jobs": 2,
+          "oob_score": false,
+          "random_state": 42,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "validation_macro_f1": 0.9758817393324948,
+        "validation_accuracy": 0.9923518164435946,
+        "model_file": "models/raw24_rf.pkl",
+        "model_sha256": "43d0821886c9b88c5a32d00e4f343a39abe1f08887b3ee6f023894c9599353e8"
+      }
+    },
+    "dir4": {
+      "dummy": {
+        "candidate_id": 0,
+        "features": [
+          "SD_front",
+          "SD_left",
+          "SD_right",
+          "SD_back"
+        ],
+        "params": {
+          "strategy": "most_frequent"
+        },
+        "estimator_params": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "validation_macro_f1": 0.15133333333333332,
+        "validation_accuracy": 0.4340344168260038,
+        "model_file": "models/dir4_dummy.pkl",
+        "model_sha256": "ee287ccc8964d8d872c898e5301659e9d09d03aa17d9f935f7fdcce5ba4afc70"
+      },
+      "logreg": {
+        "candidate_id": 1,
+        "features": [
+          "SD_front",
+          "SD_left",
+          "SD_right",
+          "SD_back"
+        ],
+        "params": {
+          "C": 1.0,
+          "max_iter": 2000,
+          "random_state": 42,
+          "solver": "lbfgs"
+        },
+        "estimator_params": {
+          "C": 1.0,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": 0.0,
+          "max_iter": 2000,
+          "n_jobs": null,
+          "penalty": "deprecated",
+          "random_state": 42,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "validation_macro_f1": 0.9582444174820197,
+        "validation_accuracy": 0.9627151051625239,
+        "model_file": "models/dir4_logreg.pkl",
+        "model_sha256": "6b75f4ec88ed16ed829bedbe0b0a6d0e6b99ea5022d30b223232637233151ae9",
+        "scaler_params": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "tree": {
+        "candidate_id": 3,
+        "features": [
+          "SD_front",
+          "SD_left",
+          "SD_right",
+          "SD_back"
+        ],
+        "params": {
+          "criterion": "gini",
+          "max_depth": 3,
+          "min_samples_leaf": 10,
+          "random_state": 42
+        },
+        "estimator_params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 3,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 10,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 42,
+          "splitter": "best"
+        },
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "model_file": "models/dir4_tree.pkl",
+        "model_sha256": "c094c3f621f2c0121c6c2b184cb8b33dee7841891305562b88dd4b4efe38b851",
+        "tree_depth": 3,
+        "tree_leaves": 4,
+        "rules_file": "tree_rules_dir4.txt"
+      },
+      "rf": {
+        "candidate_id": 0,
+        "features": [
+          "SD_front",
+          "SD_left",
+          "SD_right",
+          "SD_back"
+        ],
+        "params": {
+          "bootstrap": true,
+          "criterion": "gini",
+          "max_depth": 6,
+          "max_features": "sqrt",
+          "min_samples_leaf": 5,
+          "n_estimators": 150,
+          "n_jobs": 2,
+          "random_state": 42
+        },
+        "estimator_params": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 6,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 5,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 150,
+          "n_jobs": 2,
+          "oob_score": false,
+          "random_state": 42,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "model_file": "models/dir4_rf.pkl",
+        "model_sha256": "9ea6fa230be7090cd0b6e662c95e7ceb3febee98a1d7edc903718c2f9026f668"
+      }
+    },
+    "dir2": {
+      "dummy": {
+        "candidate_id": 0,
+        "features": [
+          "SD_front",
+          "SD_left"
+        ],
+        "params": {
+          "strategy": "most_frequent"
+        },
+        "estimator_params": {
+          "constant": null,
+          "random_state": null,
+          "strategy": "most_frequent"
+        },
+        "validation_macro_f1": 0.15133333333333332,
+        "validation_accuracy": 0.4340344168260038,
+        "model_file": "models/dir2_dummy.pkl",
+        "model_sha256": "a2cfe8afe2ef33b433e8e04e671af5e6d5ca5ada4ddac426dd70db4e801d0ef4"
+      },
+      "logreg": {
+        "candidate_id": 1,
+        "features": [
+          "SD_front",
+          "SD_left"
+        ],
+        "params": {
+          "C": 1.0,
+          "max_iter": 2000,
+          "random_state": 42,
+          "solver": "lbfgs"
+        },
+        "estimator_params": {
+          "C": 1.0,
+          "class_weight": null,
+          "dual": false,
+          "fit_intercept": true,
+          "intercept_scaling": 1,
+          "l1_ratio": 0.0,
+          "max_iter": 2000,
+          "n_jobs": null,
+          "penalty": "deprecated",
+          "random_state": 42,
+          "solver": "lbfgs",
+          "tol": 0.0001,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "validation_macro_f1": 0.9581833059019877,
+        "validation_accuracy": 0.9627151051625239,
+        "model_file": "models/dir2_logreg.pkl",
+        "model_sha256": "46d329ac7b5904bb44734b54d600e7f218e40591405500ef234a7fb11e5f1f31",
+        "scaler_params": {
+          "copy": true,
+          "with_mean": true,
+          "with_std": true
+        }
+      },
+      "tree": {
+        "candidate_id": 3,
+        "features": [
+          "SD_front",
+          "SD_left"
+        ],
+        "params": {
+          "criterion": "gini",
+          "max_depth": 3,
+          "min_samples_leaf": 10,
+          "random_state": 42
+        },
+        "estimator_params": {
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 3,
+          "max_features": null,
+          "max_leaf_nodes": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 10,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "random_state": 42,
+          "splitter": "best"
+        },
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "model_file": "models/dir2_tree.pkl",
+        "model_sha256": "1be9cbc8c9df97678a589147b12f0277c2e471bd97f3fb65695f8a694d330767",
+        "tree_depth": 3,
+        "tree_leaves": 4,
+        "rules_file": "tree_rules_dir2.txt"
+      },
+      "rf": {
+        "candidate_id": 0,
+        "features": [
+          "SD_front",
+          "SD_left"
+        ],
+        "params": {
+          "bootstrap": true,
+          "criterion": "gini",
+          "max_depth": 6,
+          "max_features": "sqrt",
+          "min_samples_leaf": 5,
+          "n_estimators": 150,
+          "n_jobs": 2,
+          "random_state": 42
+        },
+        "estimator_params": {
+          "bootstrap": true,
+          "ccp_alpha": 0.0,
+          "class_weight": null,
+          "criterion": "gini",
+          "max_depth": 6,
+          "max_features": "sqrt",
+          "max_leaf_nodes": null,
+          "max_samples": null,
+          "min_impurity_decrease": 0.0,
+          "min_samples_leaf": 5,
+          "min_samples_split": 2,
+          "min_weight_fraction_leaf": 0.0,
+          "monotonic_cst": null,
+          "n_estimators": 150,
+          "n_jobs": 2,
+          "oob_score": false,
+          "random_state": 42,
+          "verbose": 0,
+          "warm_start": false
+        },
+        "validation_macro_f1": 1.0,
+        "validation_accuracy": 1.0,
+        "model_file": "models/dir2_rf.pkl",
+        "model_sha256": "e9dbcabf4565625fb656893c798f97563e8457fab3b3a1376f34b06bfde8dbd5"
+      }
+    }
+  }
+}

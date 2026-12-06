@@ -1,0 +1,21 @@
+# Identical candidate grids for each feature representation.
+# Fit on train only; select by validation macro-F1.
+models:
+  dummy:
+    strategy: most_frequent
+  logreg:
+    solver: lbfgs
+    max_iter: 2000
+    C: [0.1, 1.0, 10.0]
+  tree:
+    criterion: gini
+    max_depth: [2, 3, 4, 6]
+    min_samples_leaf: [1, 5, 10]
+  rf:
+    criterion: gini
+    n_estimators: 150
+    max_features: sqrt
+    bootstrap: true
+    n_jobs: 2
+    max_depth: [6, 12, null]
+    min_samples_leaf: [1, 5]

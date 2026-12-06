@@ -1,0 +1,46 @@
+|--- US15 <= 0.901500
+|   |--- US15 <= 0.898500
+|   |   |--- class: Sharp-Right-Turn
+|   |--- US15 >  0.898500
+|   |   |--- class: Sharp-Right-Turn
+|--- US15 >  0.901500
+|   |--- US19 <= 0.504500
+|   |   |--- US12 <= 1.172500
+|   |   |   |--- class: Sharp-Right-Turn
+|   |   |--- US12 >  1.172500
+|   |   |   |--- US14 <= 1.273500
+|   |   |   |   |--- class: Sharp-Right-Turn
+|   |   |   |--- US14 >  1.273500
+|   |   |   |   |--- US19 <= 0.495500
+|   |   |   |   |   |--- class: Slight-Right-Turn
+|   |   |   |   |--- US19 >  0.495500
+|   |   |   |   |   |--- US20 <= 0.495000
+|   |   |   |   |   |   |--- class: Slight-Right-Turn
+|   |   |   |   |   |--- US20 >  0.495000
+|   |   |   |   |   |   |--- class: Move-Forward
+|   |--- US19 >  0.504500
+|   |   |--- US12 <= 0.906500
+|   |   |   |--- US12 <= 0.899500
+|   |   |   |   |--- class: Sharp-Right-Turn
+|   |   |   |--- US12 >  0.899500
+|   |   |   |   |--- class: Sharp-Right-Turn
+|   |   |--- US12 >  0.906500
+|   |   |   |--- US18 <= 1.024500
+|   |   |   |   |--- US14 <= 0.902000
+|   |   |   |   |   |--- class: Sharp-Right-Turn
+|   |   |   |   |--- US14 >  0.902000
+|   |   |   |   |   |--- US20 <= 0.496500
+|   |   |   |   |   |   |--- class: Slight-Right-Turn
+|   |   |   |   |   |--- US20 >  0.496500
+|   |   |   |   |   |   |--- class: Move-Forward
+|   |   |   |--- US18 >  1.024500
+|   |   |   |   |--- US20 <= 0.911500
+|   |   |   |   |   |--- US20 <= 0.492000
+|   |   |   |   |   |   |--- class: Slight-Right-Turn
+|   |   |   |   |   |--- US20 >  0.492000
+|   |   |   |   |   |   |--- class: Move-Forward
+|   |   |   |   |--- US20 >  0.911500
+|   |   |   |   |   |--- US19 <= 0.887000
+|   |   |   |   |   |   |--- class: Move-Forward
+|   |   |   |   |   |--- US19 >  0.887000
+|   |   |   |   |   |   |--- class: Slight-Left-Turn

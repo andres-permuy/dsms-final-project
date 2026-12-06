@@ -1,0 +1,10 @@
+|--- SD_front <= 0.900500
+|   |--- class: Sharp-Right-Turn
+|--- SD_front >  0.900500
+|   |--- SD_left <= 0.494500
+|   |   |--- class: Slight-Right-Turn
+|   |--- SD_left >  0.494500
+|   |   |--- SD_left <= 0.901000
+|   |   |   |--- class: Move-Forward
+|   |   |--- SD_left >  0.901000
+|   |   |   |--- class: Slight-Left-Turn
