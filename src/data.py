@@ -2,6 +2,7 @@
 
 import csv
 import hashlib
+import json
 from pathlib import Path
 
 import numpy as np
@@ -210,3 +211,43 @@ def build_split(actions, config):
     if missing:
         raise ValueError(f"Training lacks classes {missing}; review protocol before modeling")
     return manifest, support
+
+
+def load_verified_datasets(config):
+    """Verify Phase 1 artifacts and return data with the frozen manifest.
+
+    Args:
+        config (dict): Loaded project configuration.
+
+    Returns:
+        tuple: Dataset frames, canonical split dataframe, and saved audit dict.
+
+    Raises:
+        ValueError: If the audited sources, split or configuration have changed.
+        OSError: If required audit artifacts or source files are missing.
+    """
+    # Require a successful prior audit rather than silently creating a new split.
+    results = config["paths"]["results"]
+    audit = json.loads((results / "data_audit.json").read_text(encoding="utf-8"))
+    split_path = results / "split_manifest.csv"
+    if audit.get("status") != "passed":
+        raise ValueError("Phase 1 audit has not passed")
+    if audit.get("split_sha256") != file_sha256(split_path):
+        raise ValueError("Split manifest hash mismatch")
+    if audit.get("split_settings") != config["split"]:
+        raise ValueError("Split settings differ from the audited configuration")
+
+    # Revalidate the source files, then compare their hashes and schemas.
+    frames, current = load_datasets(config)
+    if audit.get("representations") != current["representations"]:
+        raise ValueError("Source data or schema differs from the Phase 1 audit")
+    if (audit.get("labels") != config["dataset"]["labels"] or
+            audit.get("sample_rate_hz") != config["dataset"]["sample_rate_hz"]):
+        raise ValueError("Dataset labels or sampling rate differ from the audit")
+
+    # Check the saved row IDs and partitions against the frozen protocol.
+    manifest = pd.read_csv(split_path)
+    expected, support = build_split(frames["raw24"]["action"], config)
+    if not manifest.equals(expected) or audit.get("partitions") != support:
+        raise ValueError("Saved split or class support differs from the frozen protocol")
+    return frames, manifest, audit

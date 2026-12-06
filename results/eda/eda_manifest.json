@@ -1,0 +1,53 @@
+{
+  "status": "passed",
+  "analysis_partition": "train",
+  "training_rows": 3228,
+  "holdout_usage": "Audited class support only; no validation/test feature analysis",
+  "split_sha256": "efc6087ce35f612545882fa1164279c540b77199da055e644804ca55bba5fab8",
+  "source_sha256": {
+    "raw24": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+    "dir4": "3e2f8ec98af5cc66d31b120222f92c0fbfd5033bbc78e50f8edf74f2e236c9ee",
+    "dir2": "901f0027c108917e47ee4e67beda95d6e81b598646c05383816db6905915983d"
+  },
+  "eda_config_sha256": "fb2775d9c954823714225eb8a9edbcb4794f136ce232a18807573f111bc96a5d",
+  "plot_settings": {
+    "dpi": 160,
+    "trace_start": 0,
+    "trace_rows": 180,
+    "trace_representation": "dir4",
+    "trace_features": [
+      "SD_front",
+      "SD_left",
+      "SD_right",
+      "SD_back"
+    ],
+    "scatter_representation": "dir2",
+    "scatter_features": [
+      "SD_front",
+      "SD_left"
+    ]
+  },
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.8",
+    "PyYAML": "6.0.3"
+  },
+  "artifacts": {
+    "tables/class_support.csv": "89cc2611c5290fedc2473827a8995164d0aabdfca3d2a26f1d81ba48d023cb67",
+    "tables/correlation_raw24.csv": "f89210927c2ee7838e5d30bae8c8eba0daf335669d79c594ef91a8051dd2e58c",
+    "tables/correlation_dir4.csv": "962befb9ceefaf803df583cc5643d0d6097533d67956fa0983c7aaf3432aae6e",
+    "tables/correlation_dir2.csv": "ed036682fb01f6950ed8daa6f920dafe49660aeaefd2981bc7102ef8773ddbb9",
+    "tables/feature_statistics.csv": "ea57c143573e0baccd00dcf4ad611ea5539e482bc3f973b2296f4abe421862a1",
+    "tables/feature_by_action.csv": "509841fea09c3784ff0ea9604f6ce0f3741bceee3dd0e16cdf9480918528214e",
+    "tables/input_ambiguity.csv": "22fdbcd8566d1e0a6ee1a945507e102f52df3bc3100ae019720b953dc34ba500",
+    "figures/class_distribution.png": "b2cf3d8113ab66f3f05f8e6369299302b8483b26a09a9a58e7000804d1b83edc",
+    "figures/feature_distributions_raw24.png": "e94e197fbde4e41bceec3c7da3f05e937435b1d1d0eb96d9bea240114d55a2bf",
+    "figures/feature_distributions_dir4.png": "fbb76cbad0ba97ad54e2246eca5d5e89ad581ec39cc3e9dcda1838a54f4f377a",
+    "figures/feature_distributions_dir2.png": "477efaa192d5be13630149e7acfdfa287f741b5d88b42079a1ef7affeeea15bb",
+    "figures/sensor_correlation.png": "0254dc9c1a568c708f9a12c9d5cf2609129b9b5b1eb09cb41c4d32f73b83041b",
+    "figures/directional_scatter.png": "6690f691334f4bcdd33f1035b391911e1e7f831cdbe659b001aeacdca09f17ea",
+    "figures/sensor_trace.png": "7037fac5c811532a6c90a29193d9a52e04c9a1989210bb86f819a754e49ea498",
+    "figures/input_ambiguity.png": "9968e4178bb8e14a4419513472a74ef94e60b1990483b5dcccfb1dfa32e713da"
+  }
+}

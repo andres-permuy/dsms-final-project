@@ -1,4 +1,4 @@
-"""Project entrypoint. Phase 1 implements the data audit stage only."""
+"""Project entrypoint for data audit and training-only exploratory analysis."""
 
 import argparse
 import csv
@@ -85,10 +85,16 @@ def run_audit(config):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--stage", choices=["audit"], required=True)
+    parser.add_argument("--stage", choices=["audit", "eda"], required=True)
     parser.add_argument("--config", default=DEFAULT_CONFIG, help="Project YAML path")
+    parser.add_argument("--eda-config", default="config/eda.yaml", help="EDA YAML path")
     args = parser.parse_args()
     try:
-        run_audit(load_config(args.config))
-    except (OSError, ValueError, csv.Error) as error:
-        parser.exit(1, f"Audit failed: {error}\nDo not use prior audit outputs until corrected.\n")
+        config = load_config(args.config)
+        if args.stage == "audit":
+            run_audit(config)
+        else:
+            from src.eda import run_eda
+            run_eda(config, args.eda_config)
+    except (OSError, ValueError, KeyError, TypeError, csv.Error) as error:
+        parser.exit(1, f"{args.stage.upper()} failed: {error}\nDo not use prior stage outputs until corrected.\n")

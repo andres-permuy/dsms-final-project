@@ -1,0 +1,4 @@
+representation,feature_count,rows,unique_input_vectors,duplicate_input_rows,duplicate_full_rows,conflicting_input_vectors,rows_in_conflicting_groups,conflicting_row_fraction,minimum_in_sample_lookup_errors,in_sample_lookup_accuracy_ceiling
+raw24,24,3228,3228,0,0,0,0,0.0,0,1.0
+dir4,4,3228,3193,35,35,0,0,0.0,0,1.0
+dir2,2,3228,3061,167,167,0,0,0.0,0,1.0

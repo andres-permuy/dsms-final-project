@@ -1,0 +1,11 @@
+# Phase 2: analysis is restricted to the frozen training partition.
+# Holdout action counts are reported only as partition integrity metadata.
+plots:
+  dpi: 160
+  # Relative to the beginning of the training partition; never choose by test results.
+  trace_start: 0
+  trace_rows: 180
+  trace_representation: dir4
+  trace_features: [SD_front, SD_left, SD_right, SD_back]
+  scatter_representation: dir2
+  scatter_features: [SD_front, SD_left]
