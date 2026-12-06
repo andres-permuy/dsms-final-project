@@ -1,0 +1,54 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-06T22:10:44.480903+00:00",
+  "evaluation_partition": "test",
+  "test_scored": true,
+  "refit": false,
+  "n_test": 1092,
+  "model_count": 12,
+  "prediction_count": 13104,
+  "training_manifest_sha256": "721d1049d49a5cabe17e05fad1548303705cc0dc8bb748041d5288cb3f85cb8a",
+  "source_sha256": {
+    "raw24": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+    "dir4": "3e2f8ec98af5cc66d31b120222f92c0fbfd5033bbc78e50f8edf74f2e236c9ee",
+    "dir2": "901f0027c108917e47ee4e67beda95d6e81b598646c05383816db6905915983d"
+  },
+  "split_sha256": "efc6087ce35f612545882fa1164279c540b77199da055e644804ca55bba5fab8",
+  "evaluation_config_sha256": "8784601e4995f28c8be92d8046b8729541cbae557f74afe7cc2a35cd66456e96",
+  "training_code_sha256": {
+    "models.py": "d34fe9012033a70aee0e1beb5a6b92ca62eb1476a81ba7c3f79214f1b84eea03",
+    "data.py": "158323cb5b5f417befb0b749cc460788973c7e857cc48ece46fcbd472eb62880",
+    "evaluation.py": "d775fc7e135ed64bd4038ec6ed37c13299b363e1c48d52da50d502bc775b4c2a",
+    "run_experiments.py": "4ea8d4eafbbb7644e7fc9bd57a0568f5343651b3a356c347b6fb6dba27f868a7"
+  },
+  "code_sha256": {
+    "heldout.py": "01271ce3a05cd4e7929d637179daa89ad3721102866ab31c1c796e0e7a501e8b",
+    "evaluation.py": "d775fc7e135ed64bd4038ec6ed37c13299b363e1c48d52da50d502bc775b4c2a",
+    "run_experiments.py": "e832a603f6a8376389e9725a948357b1ffb01b2f06e897097817255a1abcf2d8"
+  },
+  "python_version": "3.12.3",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "PyYAML": "6.0.3",
+    "scikit-learn": "1.8.0",
+    "scipy": "1.18.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0",
+    "matplotlib": "3.10.8"
+  },
+  "artifacts": {
+    "tables/test_metrics.csv": "21b5cd34bb6a505c878a064f8faf134f031e4d262a4040961dd058b5e1404b58",
+    "tables/per_action_metrics.csv": "df0c40dfb963412ab0b0683f0c2c0bf636ac56e507182b06c6d25ad972dcfbbb",
+    "tables/confusion_matrices.csv": "2284e536e6462c2f02f41cf6a5129c690227eb3c90fe8f30f4bf8fd81ad17679",
+    "tables/predictions.csv": "9e9c5275c43f691b6c2798b7fe1e8ddd0e8662ad7516c55d5600d954c2e3520e",
+    "tables/misclassified.csv": "ec35ef9b07caa7def0185f9ffaef7425133429ebab6862703a65c3e15b45b5a5",
+    "figures/macro_f1_vs_dimensions.png": "7b551ac5962745f87e76741ad45d58df0a8a16be9d8cdc5a8a98a72558e08063",
+    "figures/model_comparison.png": "196f7b0d532cffa0532fde1f04fde7e24702d9ba1bd74b7ef6f9b694305df002",
+    "figures/confusion_matrices.png": "0030f3c21aea7769a289e4a9447477d64360b61ea449527ecb0e6ef76bcc5814",
+    "figures/per_action_recall.png": "7413464804c3c105c3ea2aa3ef97e41cf4e7e4ff2baa3f3c6f0eb9fdfbb1186d",
+    "figures/generalization.png": "f6544da2139f121157cd3c844aeefc32dea3d33efb3765b967e3f59eb62a73b8",
+    "figures/learned_tree.png": "71c3aa1853fd0a70b92329b46fa549bd5dd818f6b1855a110c6a2ac7f8f4c499",
+    "figures/decision_regions.png": "b1e4215b2ff769439ddf5cf7bb9ba8a25ff43af19b6304f8067624e028cfbf6d"
+  }
+}

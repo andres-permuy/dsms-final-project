@@ -1,0 +1,6 @@
+# Reporting settings only: no training or model selection parameters.
+plots:
+  dpi: 180
+  boundary_resolution: 250
+  interpretation_feature_set: dir2
+  interpretation_model: tree
