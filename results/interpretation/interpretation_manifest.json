@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "created_utc": "2026-12-06T22:38:22.640506+00:00",
+  "refit": false,
+  "new_predictions": false,
+  "settings": {
+    "reference_representation": "raw24",
+    "focus_representation": "dir2",
+    "error_model": "logreg",
+    "plot_dpi": 180
+  },
+  "settings_sha256": "db182c9e1678f7c25ddaa6771cce7503078eea50808c52c4d69f3069a5b2c198",
+  "code_sha256": "63bb80ee0f0412ee34c55227a4f8910978400d8123e1c830a34b6be135682f1c",
+  "upstream_manifest_sha256": {
+    "data_audit.json": "d5ab733ace96c51bec334ab452ddaa6aa68b040565bf58684c828c532b4474bc",
+    "eda/eda_manifest.json": "08f704b8fd055d01149056d9351e17038e72e0c3814c5245ea65159fe981cd24",
+    "training_manifest.json": "721d1049d49a5cabe17e05fad1548303705cc0dc8bb748041d5288cb3f85cb8a",
+    "evaluation/evaluation_manifest.json": "5b571cf3947e7dff2024605123c9dd38692a844a83edbd3369afdf4e9635da21",
+    "split_manifest.csv": "efc6087ce35f612545882fa1164279c540b77199da055e644804ca55bba5fab8"
+  },
+  "verified_upstream_artifacts": 44,
+  "prediction_count": 13104,
+  "artifacts": {
+    "tables/performance_summary.csv": "e3e67cd5f1ea72e1f69ae643a0eb15897b450e44e4785bc93f51ac2e63fd1966",
+    "tables/error_transitions.csv": "3e5c8ab17afca83735165b90ac2be0a92afa471e42df0ffc1373506483b29c8c",
+    "tables/training_ambiguity.csv": "6d59161380c9122c539e8302be3d2e4a3ed887b7145f759b5fe40cbffa27a97c",
+    "figures/error_transitions.png": "7254d99064738bdac6f96a9b3e7dc800f5a5c1d05dc4759b0967c286f99d607f"
+  }
+}

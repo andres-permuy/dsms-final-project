@@ -1,0 +1,5 @@
+# Reporting only; these values do not affect trained models or test predictions.
+reference_representation: raw24
+focus_representation: dir2
+error_model: logreg
+plot_dpi: 180
