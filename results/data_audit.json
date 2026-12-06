@@ -1,0 +1,282 @@
+{
+  "representations": {
+    "raw24": {
+      "filename": "sensor_readings_24.data",
+      "sha256": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+      "shape": [
+        5456,
+        25
+      ],
+      "separator": "comma",
+      "feature_names": [
+        "US1",
+        "US2",
+        "US3",
+        "US4",
+        "US5",
+        "US6",
+        "US7",
+        "US8",
+        "US9",
+        "US10",
+        "US11",
+        "US12",
+        "US13",
+        "US14",
+        "US15",
+        "US16",
+        "US17",
+        "US18",
+        "US19",
+        "US20",
+        "US21",
+        "US22",
+        "US23",
+        "US24"
+      ],
+      "missing_values": 0,
+      "finite_features": true,
+      "duplicate_rows": 0,
+      "class_counts": {
+        "Move-Forward": 2205,
+        "Slight-Right-Turn": 826,
+        "Sharp-Right-Turn": 2097,
+        "Slight-Left-Turn": 328
+      },
+      "feature_min": {
+        "US1": 0.4,
+        "US2": 0.437,
+        "US3": 0.47,
+        "US4": 0.833,
+        "US5": 1.12,
+        "US6": 1.114,
+        "US7": 1.122,
+        "US8": 0.859,
+        "US9": 0.836,
+        "US10": 0.81,
+        "US11": 0.783,
+        "US12": 0.778,
+        "US13": 0.77,
+        "US14": 0.756,
+        "US15": 0.495,
+        "US16": 0.424,
+        "US17": 0.373,
+        "US18": 0.354,
+        "US19": 0.34,
+        "US20": 0.355,
+        "US21": 0.38,
+        "US22": 0.37,
+        "US23": 0.367,
+        "US24": 0.377
+      },
+      "feature_max": {
+        "US1": 5.0,
+        "US2": 5.025,
+        "US3": 5.029,
+        "US4": 5.017,
+        "US5": 5.0,
+        "US6": 5.005,
+        "US7": 5.008,
+        "US8": 5.087,
+        "US9": 5.0,
+        "US10": 5.022,
+        "US11": 5.019,
+        "US12": 5.0,
+        "US13": 5.003,
+        "US14": 5.0,
+        "US15": 5.0,
+        "US16": 5.0,
+        "US17": 5.0,
+        "US18": 5.0,
+        "US19": 5.0,
+        "US20": 5.0,
+        "US21": 5.0,
+        "US22": 5.0,
+        "US23": 5.0,
+        "US24": 5.0
+      }
+    },
+    "dir4": {
+      "filename": "sensor_readings_4.data",
+      "sha256": "3e2f8ec98af5cc66d31b120222f92c0fbfd5033bbc78e50f8edf74f2e236c9ee",
+      "shape": [
+        5456,
+        5
+      ],
+      "separator": "comma",
+      "feature_names": [
+        "SD_front",
+        "SD_left",
+        "SD_right",
+        "SD_back"
+      ],
+      "missing_values": 0,
+      "finite_features": true,
+      "duplicate_rows": 50,
+      "class_counts": {
+        "Move-Forward": 2205,
+        "Slight-Right-Turn": 826,
+        "Sharp-Right-Turn": 2097,
+        "Slight-Left-Turn": 328
+      },
+      "feature_min": {
+        "SD_front": 0.495,
+        "SD_left": 0.34,
+        "SD_right": 0.836,
+        "SD_back": 0.367
+      },
+      "feature_max": {
+        "SD_front": 5.0,
+        "SD_left": 5.0,
+        "SD_right": 5.0,
+        "SD_back": 5.0
+      }
+    },
+    "dir2": {
+      "filename": "sensor_readings_2.data",
+      "sha256": "901f0027c108917e47ee4e67beda95d6e81b598646c05383816db6905915983d",
+      "shape": [
+        5456,
+        3
+      ],
+      "separator": "comma",
+      "feature_names": [
+        "SD_front",
+        "SD_left"
+      ],
+      "missing_values": 0,
+      "finite_features": true,
+      "duplicate_rows": 279,
+      "class_counts": {
+        "Move-Forward": 2205,
+        "Slight-Right-Turn": 826,
+        "Sharp-Right-Turn": 2097,
+        "Slight-Left-Turn": 328
+      },
+      "feature_min": {
+        "SD_front": 0.495,
+        "SD_left": 0.34
+      },
+      "feature_max": {
+        "SD_front": 5.0,
+        "SD_left": 5.0
+      }
+    }
+  },
+  "rowwise_labels_match": true,
+  "dir4_dir2_shared_features_match": true,
+  "dir4_dir2_max_abs_difference": 0.0,
+  "alignment_atol": 1e-08,
+  "alignment_limitation": "Raw24 order relies on UCI documentation and label checks; no independent timestamps or lap IDs.",
+  "status": "passed",
+  "audited_utc": "2026-12-06T20:54:21.378525+00:00",
+  "dataset": "Wall-Following Robot Navigation Data",
+  "source_url": "https://archive.ics.uci.edu/dataset/194/wall+following+robot+navigation+data",
+  "archive_url": "https://archive.ics.uci.edu/static/public/194/wall%2Bfollowing%2Brobot%2Bnavigation%2Bdata.zip",
+  "doi": "https://doi.org/10.24432/C57C8W",
+  "citation": "Freire, A., Veloso, M., & Barreto, G. (2009). Wall-Following Robot Navigation Data. UCI Machine Learning Repository.",
+  "license": "CC BY 4.0",
+  "raw_path": "sources/raw",
+  "download_provenance": {
+    "retrieved_utc": "2026-12-06T20:54:20.264996+00:00",
+    "archive_url": "https://archive.ics.uci.edu/static/public/194/wall%2Bfollowing%2Brobot%2Bnavigation%2Bdata.zip",
+    "source_url": "https://archive.ics.uci.edu/dataset/194/wall+following+robot+navigation+data",
+    "doi": "https://doi.org/10.24432/C57C8W",
+    "citation": "Freire, A., Veloso, M., & Barreto, G. (2009). Wall-Following Robot Navigation Data. UCI Machine Learning Repository.",
+    "license": "CC BY 4.0",
+    "files": {
+      "sensor_readings_24.data": {
+        "sha256": "6e9728dedef8b35e31ba0be11aea85aa53bd248ab33652777df81b95a4cc8c00",
+        "status": "downloaded"
+      },
+      "sensor_readings_4.data": {
+        "sha256": "3e2f8ec98af5cc66d31b120222f92c0fbfd5033bbc78e50f8edf74f2e236c9ee",
+        "status": "downloaded"
+      },
+      "sensor_readings_2.data": {
+        "sha256": "901f0027c108917e47ee4e67beda95d6e81b598646c05383816db6905915983d",
+        "status": "downloaded"
+      }
+    }
+  },
+  "provenance_note": "Hashes match recorded download manifest",
+  "expected_rows": 5456,
+  "sample_rate_hz": 9,
+  "labels": [
+    "Move-Forward",
+    "Slight-Right-Turn",
+    "Sharp-Right-Turn",
+    "Slight-Left-Turn"
+  ],
+  "split_settings": {
+    "train_fraction": 0.6,
+    "validation_end_fraction": 0.8,
+    "gap_rows": 45
+  },
+  "partitions": {
+    "train": {
+      "start": 0,
+      "stop": 3228,
+      "rows": 3228,
+      "class_counts": {
+        "Move-Forward": 1282,
+        "Slight-Right-Turn": 540,
+        "Sharp-Right-Turn": 1223,
+        "Slight-Left-Turn": 183
+      }
+    },
+    "gap1": {
+      "start": 3228,
+      "stop": 3273,
+      "rows": 45,
+      "class_counts": {
+        "Move-Forward": 1,
+        "Slight-Right-Turn": 24,
+        "Sharp-Right-Turn": 20,
+        "Slight-Left-Turn": 0
+      }
+    },
+    "validation": {
+      "start": 3273,
+      "stop": 4319,
+      "rows": 1046,
+      "class_counts": {
+        "Move-Forward": 454,
+        "Slight-Right-Turn": 114,
+        "Sharp-Right-Turn": 440,
+        "Slight-Left-Turn": 38
+      }
+    },
+    "gap2": {
+      "start": 4319,
+      "stop": 4364,
+      "rows": 45,
+      "class_counts": {
+        "Move-Forward": 39,
+        "Slight-Right-Turn": 0,
+        "Sharp-Right-Turn": 6,
+        "Slight-Left-Turn": 0
+      }
+    },
+    "test": {
+      "start": 4364,
+      "stop": 5456,
+      "rows": 1092,
+      "class_counts": {
+        "Move-Forward": 429,
+        "Slight-Right-Turn": 148,
+        "Sharp-Right-Turn": 408,
+        "Slight-Left-Turn": 107
+      }
+    }
+  },
+  "warnings": [],
+  "discrepancies": [],
+  "python_version": "3.12.3",
+  "package_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "PyYAML": "6.0.3"
+  },
+  "split_sha256": "efc6087ce35f612545882fa1164279c540b77199da055e644804ca55bba5fab8"
+}

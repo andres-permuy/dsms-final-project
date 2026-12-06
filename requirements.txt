@@ -1,0 +1,8 @@
+# Phase 1 and planned modeling/plotting dependencies.
+# Versions available in the Phase 1 verification environment (Python 3.13.5).
+# Recommended team interpreter: Python 3.11 or 3.12; use a virtual environment.
+numpy==2.3.5
+pandas==2.2.3
+PyYAML==6.0.3
+scikit-learn==1.8.0
+matplotlib==3.10.8

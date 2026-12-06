@@ -1,0 +1,40 @@
+# Shared project configuration. Paths are relative to the repository root.
+paths:
+  raw: sources/raw
+  results: results
+
+dataset:
+  name: Wall-Following Robot Navigation Data
+  source_url: https://archive.ics.uci.edu/dataset/194/wall+following+robot+navigation+data
+  archive_url: https://archive.ics.uci.edu/static/public/194/wall%2Bfollowing%2Brobot%2Bnavigation%2Bdata.zip
+  doi: https://doi.org/10.24432/C57C8W
+  citation: Freire, A., Veloso, M., & Barreto, G. (2009). Wall-Following Robot Navigation Data. UCI Machine Learning Repository.
+  license: CC BY 4.0
+  download_timeout_seconds: 60
+  expected_rows: 5456
+  sample_rate_hz: 9
+  alignment_atol: 1.0e-8
+  labels:
+    - Move-Forward
+    - Slight-Right-Turn
+    - Sharp-Right-Turn
+    - Slight-Left-Turn
+  representations:
+    raw24:
+      filename: sensor_readings_24.data
+      features: [US1, US2, US3, US4, US5, US6, US7, US8, US9, US10, US11, US12, US13, US14, US15, US16, US17, US18, US19, US20, US21, US22, US23, US24]
+    dir4:
+      filename: sensor_readings_4.data
+      features: [SD_front, SD_left, SD_right, SD_back]
+    dir2:
+      filename: sensor_readings_2.data
+      features: [SD_front, SD_left]
+
+# Frozen protocol from PROJECT_PLAN.md. Do not change after seeing test results.
+split:
+  train_fraction: 0.60
+  validation_end_fraction: 0.80
+  gap_rows: 45
+
+experiment:
+  seed: 42
